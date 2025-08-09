@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>معرض المشاريع - منيسهم</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fminisahm2254back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-inter">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-subtle sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 4l8 4v12l-8 4-8-4V10l8-4z"/>
+                            <circle cx="16" cy="16" r="4"/>
+                        </svg>
+                    </div>
+                    <div class="mr-3">
+                        <h1 class="text-xl font-cairo font-bold text-primary">منيسهم</h1>
+                        <p class="text-xs text-text-secondary">استثمر بذكاء</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:block">
+                    <div class="mr-10 flex items-baseline space-x-reverse space-x-4">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary font-cairo px-3 py-2 rounded-md text-sm transition-smooth">الرئيسية</a>
+                        <a href="projects_gallery.html" class="text-primary font-cairo font-semibold px-3 py-2 rounded-md text-sm">المشاريع</a>
+                        <a href="investment_dashboard.html" class="text-text-secondary hover:text-primary font-cairo px-3 py-2 rounded-md text-sm transition-smooth">محفظتي</a>
+                        <a href="educational_hub.html" class="text-text-secondary hover:text-primary font-cairo px-3 py-2 rounded-md text-sm transition-smooth">التعلم</a>
+                        <a href="about_minisahm.html" class="text-text-secondary hover:text-primary font-cairo px-3 py-2 rounded-md text-sm transition-smooth">عن منيسهم</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <button class="btn-primary text-sm">تسجيل الدخول</button>
+                    <button class="bg-secondary hover:bg-secondary-700 text-white px-4 py-2 rounded-lg font-cairo font-semibold text-sm transition-smooth">إنشاء حساب</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-br from-primary-50 to-primary-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-bold text-text-primary font-cairo mb-4">معرض المشاريع الاستثمارية</h1>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto mb-8">
+                    اكتشف أفضل الفرص الاستثمارية في المشاريع المصرية الواعدة واستثمر في مستقبل مصر
+                </p>
+                
+                <!-- Quick Stats -->
+                <div class="flex justify-center space-x-reverse space-x-8 mb-8">
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-primary font-cairo">١٢٨</div>
+                        <div class="text-sm text-text-secondary">مشروع متاح</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-accent font-cairo">٨٧٪</div>
+                        <div class="text-sm text-text-secondary">معدل النجاح</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-secondary font-cairo">٢٥٫٧ م</div>
+                        <div class="text-sm text-text-secondary">جنيه مُستثمر</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters and Search Section -->
+    <section class="py-8 bg-white border-b border-border-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Search Bar -->
+            <div class="mb-6">
+                <div class="relative max-w-md mx-auto">
+                    <input type="text" placeholder="ابحث عن المشاريع..." class="input-field pr-12 text-right" id="searchInput" />
+                    <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+                        <svg class="h-5 w-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+                <!-- Industry Filter -->
+                <div>
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">القطاع</label>
+                    <select class="input-field text-right">
+                        <option value>جميع القطاعات</option>
+                        <option value="tech">تكنولوجيا</option>
+                        <option value="food">طعام ومشروبات</option>
+                        <option value="retail">تجارة</option>
+                        <option value="services">خدمات</option>
+                        <option value="manufacturing">تصنيع</option>
+                        <option value="healthcare">صحة</option>
+                    </select>
+                </div>
+
+                <!-- Funding Stage Filter -->
+                <div>
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">مرحلة التمويل</label>
+                    <select class="input-field text-right">
+                        <option value>جميع المراحل</option>
+                        <option value="seed">بذرة</option>
+                        <option value="early">مبكرة</option>
+                        <option value="growth">نمو</option>
+                        <option value="expansion">توسع</option>
+                    </select>
+                </div>
+
+                <!-- Minimum Investment Filter -->
+                <div>
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">الحد الأدنى</label>
+                    <select class="input-field text-right">
+                        <option value>أي مبلغ</option>
+                        <option value="100">١٠٠ ج.م</option>
+                        <option value="500">٥٠٠ ج.م</option>
+                        <option value="1000">١٬٠٠٠ ج.م</option>
+                        <option value="5000">٥٬٠٠٠ ج.م</option>
+                    </select>
+                </div>
+
+                <!-- Risk Level Filter -->
+                <div>
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">مستوى المخاطر</label>
+                    <select class="input-field text-right">
+                        <option value>جميع المستويات</option>
+                        <option value="low">منخفض</option>
+                        <option value="medium">متوسط</option>
+                        <option value="high">عالي</option>
+                    </select>
+                </div>
+
+                <!-- Sort Options -->
+                <div>
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">ترتيب حسب</label>
+                    <select class="input-field text-right">
+                        <option value="newest">الأحدث</option>
+                        <option value="most-funded">الأكثر تمويلاً</option>
+                        <option value="nearly-complete">قريب من الإكتمال</option>
+                        <option value="ending-soon">ينتهي قريباً</option>
+                        <option value="highest-return">أعلى عائد متوقع</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filter Actions -->
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <button class="btn-primary text-sm px-4 py-2">
+                        <svg class="w-4 h-4 ml-1 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/>
+                        </svg>
+                        تطبيق الفلاتر
+                    </button>
+                    <button class="text-text-secondary hover:text-primary text-sm font-cairo transition-smooth">
+                        <svg class="w-4 h-4 ml-1 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                        إعادة تعيين
+                    </button>
+                </div>
+                
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <span class="text-sm text-text-secondary">١٢٨ مشروع متاح</span>
+                    <button class="text-primary hover:text-primary-700 text-sm font-cairo transition-smooth">
+                        <svg class="w-4 h-4 ml-1 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-1v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-1c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-1"/>
+                        </svg>
+                        مقارنة المشاريع
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Recommendations -->
+    <section class="py-8 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-text-primary font-cairo">مُوصى لك</h2>
+                <span class="text-sm text-text-secondary">بناءً على اهتماماتك السابقة</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Recommended Project 1 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="مطعم الأكل الصحي" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            مُوصى
+                        </div>
+                        <div class="absolute top-3 left-3 bg-warning text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٧ أيام متبقية
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="أحمد محمد" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">مطعم الأكل الصحي</h3>
+                            <p class="text-sm text-text-secondary">أحمد محمد - القاهرة</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-cairo">طعام</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        سلسلة مطاعم تقدم وجبات صحية ومتوازنة للشباب المصري بأسعار مناسبة
+                    </p>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٧٨٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">٣٩٠٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 78%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٢٢٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">١٤٧</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٥٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('healthy-restaurant')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recommended Project 2 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=2926&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="تطبيق التوصيل" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2017/08/10/08/47/laptop-2619337_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            مُوصى
+                        </div>
+                        <div class="absolute top-3 left-3 bg-secondary text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ١٤ يوم متبقي
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="فاطمة علي" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">تطبيق التوصيل السريع</h3>
+                            <p class="text-sm text-text-secondary">فاطمة علي - الإسكندرية</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded-full text-xs font-cairo">تكنولوجيا</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        منصة توصيل ذكية تربط المتاجر المحلية بالعملاء في وقت قياسي
+                    </p>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٤٥٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">٢٢٥٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 45%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٢٨٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">٨٩</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٢٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('delivery-app')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recommended Project 3 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="متجر الأزياء" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1884581/pexels-photo-1884581.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-3 right-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            مُوصى
+                        </div>
+                        <div class="absolute top-3 left-3 bg-primary text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٢١ يوم متبقي
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="محمد حسن" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">متجر الأزياء المستدامة</h3>
+                            <p class="text-sm text-text-secondary">محمد حسن - الجيزة</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded-full text-xs font-cairo">تجارة</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        علامة تجارية مصرية للأزياء المستدامة والصديقة للبيئة
+                    </p>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٦٢٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">١٨٦٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 62%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٣٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">١٨٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">٢٠٣</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">١٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('fashion-store')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Projects Grid -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-bold text-text-primary font-cairo">جميع المشاريع</h2>
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <button class="text-text-secondary hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                        </svg>
+                    </button>
+                    <button class="text-primary">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid">
+                <!-- Project Card 1 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="مشروع التجارة الإلكترونية" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-error text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٣ أيام متبقية
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-text-secondary hover:text-error cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png" alt="سارة أحمد" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">منصة التجارة الإلكترونية</h3>
+                            <p class="text-sm text-text-secondary">سارة أحمد - المنصورة</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded-full text-xs font-cairo">تكنولوجيا</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        منصة تجارة إلكترونية متخصصة في المنتجات المحلية المصرية
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-primary ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span class="text-xs text-primary font-cairo">مراجع</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٩١٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">٤٥٥٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 91%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٣٥٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">٢٨٧</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٣٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('ecommerce-platform')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="مشروع الطاقة المتجددة" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ١٢ يوم متبقي
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-text-secondary hover:text-error cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="خالد عبدالرحمن" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">حلول الطاقة المتجددة</h3>
+                            <p class="text-sm text-text-secondary">خالد عبدالرحمن - أسوان</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded-full text-xs font-cairo">طاقة</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        شركة متخصصة في تركيب وصيانة أنظمة الطاقة الشمسية للمنازل
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-secondary ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span class="text-xs text-secondary font-cairo">مميز</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٣٤٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">١٧٠٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 34%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٢٦٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">١١٢</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">١٬٠٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('renewable-energy')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="مشروع التعليم الرقمي" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2015/07/17/22/43/student-849825_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-primary text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ١٨ يوم متبقي
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-error cursor-pointer" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2788&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="مريم حسام" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">منصة التعليم الرقمي</h3>
+                            <p class="text-sm text-text-secondary">مريم حسام - الإسكندرية</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-cairo">تعليم</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        منصة تعليمية تفاعلية تقدم دورات مهنية باللغة العربية
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٥٦٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">١٦٨٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 56%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٣٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٢٠٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">١٥٦</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٢٥٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('education-platform')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="مشروع الزراعة الذكية" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1574943320219-553eb213f72d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-secondary text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٢٥ يوم متبقي
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-text-secondary hover:text-error cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="يوسف محمد" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">الزراعة الذكية</h3>
+                            <p class="text-sm text-text-secondary">يوسف محمد - المنيا</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded-full text-xs font-cairo">زراعة</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        نظام زراعي ذكي يستخدم التكنولوجيا لتحسين الإنتاج الزراعي
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٢٨٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">١٤٠٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 28%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٢٤٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">٩٣</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٧٥٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('smart-agriculture')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="مشروع الصحة الرقمية" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-primary text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٣٠ يوم متبقي
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-text-secondary hover:text-error cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="دكتورة هبة أحمد" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">تطبيق الصحة الرقمية</h3>
+                            <p class="text-sm text-text-secondary">د. هبة أحمد - القاهرة</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-cairo">صحة</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        تطبيق طبي يربط المرضى بالأطباء ويوفر استشارات طبية عن بُعد
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-primary ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <span class="text-xs text-primary font-cairo">مراجع</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">١٥٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">٧٥٬٠٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 15%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ٥٠٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">٣٠٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">٤٥</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">٥٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('health-app')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="card card-hover group cursor-pointer" onclick="window.location.href='project_details.html'">
+                    <div class="relative mb-4">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="مشروع الحرف اليدوية" class="w-full h-48 object-cover rounded-lg group-hover:scale-105 transition-smooth" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1452860606245-08befc0ff44b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div class="absolute top-3 left-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-cairo">
+                            ٨ أيام متبقية
+                        </div>
+                        <div class="absolute top-3 right-3">
+                            <div class="bg-white rounded-full p-1 shadow-card">
+                                <svg class="w-4 h-4 text-text-secondary hover:text-error cursor-pointer" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="أمل عبدالله" class="w-10 h-10 rounded-full object-cover ml-3" loading="lazy" onerror="this.src='https://images.pixabay.com/photos/2016/08/08/09/17/avatar-1577909_1280.png'; this.onerror=null;" />
+                        <div>
+                            <h3 class="font-cairo font-semibold text-text-primary">ورشة الحرف اليدوية</h3>
+                            <p class="text-sm text-text-secondary">أمل عبدالله - أسيوط</p>
+                        </div>
+                        <div class="mr-auto">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded-full text-xs font-cairo">حرف</span>
+                        </div>
+                    </div>
+
+                    <p class="text-text-secondary text-sm mb-4">
+                        ورشة متخصصة في إنتاج الحرف اليدوية التراثية المصرية
+                    </p>
+
+                    <!-- Trust Indicators -->
+                    <div class="flex items-center space-x-reverse space-x-2 mb-3">
+                        <div class="flex items-center">
+                            <svg class="w-4 h-4 text-accent ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-xs text-accent font-cairo">موثق</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="mb-4">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">٨٣٪ مكتمل</span>
+                            <span class="font-cairo font-semibold text-primary">١٢٤٬٥٠٠ ج.م</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-accent h-2 rounded-full transition-all duration-1000 ease-out" style="width: 83%"></div>
+                        </div>
+                        <div class="text-xs text-text-secondary mt-1">الهدف: ١٥٠٬٠٠٠ ج.م</div>
+                    </div>
+
+                    <!-- Additional Details (shown on hover) -->
+                    <div class="opacity-0 group-hover:opacity-100 transition-smooth mb-4">
+                        <div class="grid grid-cols-2 gap-4 text-xs">
+                            <div>
+                                <span class="text-text-secondary">العائد المتوقع:</span>
+                                <span class="font-cairo font-semibold text-accent">١٦٪</span>
+                            </div>
+                            <div>
+                                <span class="text-text-secondary">المستثمرين:</span>
+                                <span class="font-cairo font-semibold text-primary">١٧٨</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm">
+                            <span class="text-text-secondary">الحد الأدنى:</span>
+                            <span class="font-cairo font-semibold text-primary">١٠٠ ج.م</span>
+                        </div>
+                        <button class="btn-primary text-sm px-4 py-2" onclick="event.stopPropagation(); openInvestmentModal('handicrafts-workshop')">
+                            استثمر الآن
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="btn-secondary text-lg px-8 py-4" id="loadMoreBtn">
+                    <svg class="w-5 h-5 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                    </svg>
+                    عرض المزيد من المشاريع
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Investment Modal -->
+    <div id="investmentModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg max-w-md w-full p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-lg font-cairo font-semibold text-text-primary">استثمار سريع</h3>
+                    <button onclick="closeInvestmentModal()" class="text-text-secondary hover:text-text-primary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="mb-4">
+                    <label class="block text-sm font-cairo font-semibold text-text-primary mb-2">مبلغ الاستثمار</label>
+                    <input type="number" placeholder="أدخل المبلغ بالجنيه المصري" class="input-field text-right" />
+                </div>
+                
+                <div class="mb-6">
+                    <div class="flex justify-between text-sm mb-2">
+                        <span class="text-text-secondary">الحد الأدنى: ٥٠٠ ج.م</span>
+                        <span class="text-text-secondary">الحد الأقصى: ٥٠٬٠٠٠ ج.م</span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button class="border border-border hover:border-primary hover:bg-primary-50 px-3 py-2 rounded text-sm font-cairo transition-smooth">٥٠٠ ج.م</button>
+                        <button class="border border-border hover:border-primary hover:bg-primary-50 px-3 py-2 rounded text-sm font-cairo transition-smooth">١٬٠٠٠ ج.م</button>
+                        <button class="border border-border hover:border-primary hover:bg-primary-50 px-3 py-2 rounded text-sm font-cairo transition-smooth">٥٬٠٠٠ ج.م</button>
+                    </div>
+                </div>
+                
+                <div class="flex space-x-reverse space-x-3">
+                    <button class="btn-primary flex-1">تأكيد الاستثمار</button>
+                    <button onclick="closeInvestmentModal()" class="bg-gray-200 text-text-primary px-4 py-2 rounded-lg font-cairo font-semibold transition-smooth hover:bg-gray-300">إلغاء</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary ml-3" viewBox="0 0 32 32" fill="currentColor">
+                            <path d="M16 2L4 8v16l12 6 12-6V8L16 2zm0 4l8 4v12l-8 4-8-4V10l8-4z"/>
+                            <circle cx="16" cy="16" r="4"/>
+                        </svg>
+                        <h3 class="text-xl font-cairo font-bold">منيسهم</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        منصة الاستثمار الجماعي الرائدة في مصر. نربط المستثمرين برواد الأعمال لبناء مستقبل اقتصادي أفضل.
+                    </p>
+                    <div class="flex space-x-reverse space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-cairo font-semibold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2">
+                        <li><a href="projects_gallery.html" class="text-gray-300 hover:text-primary transition-smooth">المشاريع</a></li>
+                        <li><a href="investment_dashboard.html" class="text-gray-300 hover:text-primary transition-smooth">محفظتي</a></li>
+                        <li><a href="educational_hub.html" class="text-gray-300 hover:text-primary transition-smooth">مركز التعلم</a></li>
+                        <li><a href="about_minisahm.html" class="text-gray-300 hover:text-primary transition-smooth">عن منيسهم</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="text-lg font-cairo font-semibold mb-4">الدعم</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">مركز المساعدة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">الأسئلة الشائعة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">اتصل بنا</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-cairo font-semibold mb-4">تواصل معنا</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 ml-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span class="text-gray-300">info@minisahm.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 ml-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <span class="text-gray-300">+٢٠ ١٠ ١٢٣٤ ٥٦٧٨</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 ml-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <span class="text-gray-300">القاهرة، مصر</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300">
+                    © ٢٠٢٥ منيسهم. جميع الحقوق محفوظة. | مرخص من الهيئة العامة للرقابة المالية المصرية
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Investment Modal Functions
+        function openInvestmentModal(projectId) {
+            document.getElementById('investmentModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeInvestmentModal() {
+            document.getElementById('investmentModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Load More Projects
+        document.getElementById('loadMoreBtn').addEventListener('click', function() {
+            // Simulate loading more projects
+            this.innerHTML = '<svg class="w-5 h-5 ml-2 inline animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>جاري التحميل...';
+            
+            setTimeout(() => {
+                this.innerHTML = '<svg class="w-5 h-5 ml-2 inline" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>عرض المزيد من المشاريع';
+            }, 2000);
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('investmentModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeInvestmentModal();
+            }
+        });
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            // Implement search logic here
+            console.log('Searching for:', searchTerm);
+        });
+    </script>
+</body>
+</html>
